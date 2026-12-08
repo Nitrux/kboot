@@ -59,7 +59,7 @@ For Nitrux releases where `kboot` is not available by default, do the following:
 ```
 git clone --depth=1 https://github.com/Nitrux/kboot.git $HOME/kboot
 sudo cp $HOME/kboot/usr/bin/kboot /usr/bin
-sudo cp -r $HOME/kboot/etc/kboot.d /etc
+sudo cp -R $HOME/kboot/etc/kboot.d /etc
 ```
 
 # Usage
